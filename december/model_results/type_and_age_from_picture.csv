@@ -1,0 +1,8 @@
+task,n,n_male_or_adult,model,AUC,correct,always_most_common
+"male or female, day-1 adults",63,23.0,scale weight only,0.9413043478260869,0.9523809523809523,0.6349206349206349
+"male or female, day-1 adults",63,23.0,shape ratio only,0.8695652173913043,0.8253968253968254,0.6349206349206349
+"male or female, day-1 adults",63,23.0,"picture only: size, shape, fat",0.9195652173913043,0.8571428571428571,0.6349206349206349
+"calf or adult, day 1 (chilled)",105,,area only,0.9852607709750567,0.9238095238095239,0.6
+"calf or adult, day 1 (chilled)",105,,"picture only: size, shape, fat",0.9773242630385487,0.9428571428571428,0.6
+"calf or adult, day 2 (fresh)",46,,area only,0.9958333333333333,0.9565217391304348,0.8695652173913043
+"calf or adult, day 2 (fresh)",46,,"picture only: size, shape, fat",0.9916666666666666,0.9565217391304348,0.8695652173913043

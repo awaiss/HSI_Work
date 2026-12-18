@@ -1,0 +1,43 @@
+# Data and results never go on GitHub: scans are large, and the slaughter lists hold herd,
+# supplier and personal-number columns.
+*.raw
+*.dat
+*.hdr
+*.img
+*.spe
+*.figspec*
+*.xlsx
+*.xls
+*.csv
+*.npy
+*.pdf
+*.docx
+*.pptx
+*.zip
+results/
+results_*/
+output/
+scans/
+DataSets/
+new_data/
+labels/
+tagging/
+outlines/
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Segmentation outputs that are safe to share (no slaughter-list columns)
+!december/segmentation_results/
+!december/segmentation_results/segmentation_measures.csv
+!december/model_results/
+!december/model_results/*.csv
